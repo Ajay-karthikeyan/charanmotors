@@ -1,0 +1,740 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cheran Motors</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                <img src="assets/Cheran Motors_ logo.png"
+                     alt="Cheran Motors Logo">
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#bikes">Bikes</a></li>
+                <li><a href="#why-choose-us">Why Choose Us</a></li>
+                <li><a href="#buying-guide">Buying Guide</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+                <li class="mobile-contact">
+                    <a href="#contact">Enquire Now</a>
+                </li>
+            </ul>
+
+            <a href="#contact" class="nav-button">
+                Enquire Now
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+    </header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+
+    <div class="hero-container">
+
+        <!-- Left Content -->
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                YOUR TRUSTED RIDE PARTNER
+            </span>
+
+            <h1>
+                Second Hand Bike Shop
+                <span>in Udumalpet</span>
+            </h1>
+
+            <p>
+                Looking for a second-hand bike in Udumalpet?
+                Explore pre-owned motorcycles that match your
+                budget and daily travel needs. Compare different
+                models and choose a bike that suits your
+                requirements.
+            </p>
+
+            <div class="hero-highlights">
+                <div>
+                    <span class="highlight-icon">✓</span>
+                    Multiple Bike Options
+                </div>
+
+                <div>
+                    <span class="highlight-icon">✓</span>
+                    Budget-Friendly Choices
+                </div>
+
+                <div>
+                    <span class="highlight-icon">✓</span>
+                    Easy Enquiry
+                </div>
+            </div>
+
+            <a href="#contact" class="hero-button">
+                Explore Your Options
+                <span>→</span>
+            </a>
+
+        </div>
+
+
+        <!-- Right Enquiry Form -->
+        <div class="hero-form-wrapper" id="contact">
+
+            <div class="form-heading">
+                <span>GET STARTED</span>
+
+                <h2>Find Your Dream Bike</h2>
+
+                <p>Submit your details for a bike enquiry.</p>
+            </div>
+
+            <form id="bikeEnquiryForm">
+
+                <div class="form-group">
+                    <label for="customerName">Full Name</label>
+                    <input
+                        type="text"
+                        id="customerName"
+                        name="customerName"
+                        placeholder="Enter your name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Mobile Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your mobile number"
+                        pattern="[6-9][0-9]{9}"
+                        maxlength="10"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="bikeBrand">Preferred Bike Brand</label>
+
+                    <select id="bikeBrand" name="bikeBrand" required>
+                        <option value="">Select a brand</option>
+                        <option value="Honda">Honda</option>
+                        <option value="Hero">Hero</option>
+                        <option value="Bajaj">Bajaj</option>
+                        <option value="TVS">TVS</option>
+                        <option value="Yamaha">Yamaha</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="budget">Your Budget</label>
+
+                    <select id="budget" name="budget" required>
+                        <option value="">Select your budget</option>
+                        <option value="Below 30000">Below ₹30,000</option>
+                        <option value="30000-50000">₹30,000 - ₹50,000</option>
+                        <option value="50000-75000">₹50,000 - ₹75,000</option>
+                        <option value="75000-100000">₹75,000 - ₹1,00,000</option>
+                        <option value="Above 100000">Above ₹1,00,000</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="form-submit">
+                    Submit Enquiry
+                    <span>→</span>
+                </button>
+
+                <p class="form-note">
+                    Please provide your correct contact details.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- FIND THE BEST SECOND-HAND BIKE SHOP -->
+
+<section class="cm-section" id="find-bike-shop">
+    <div class="cm-container">
+
+        <div class="cm-intro-grid">
+            <div class="cm-intro-content">
+                <span class="cm-label">FIND YOUR NEXT RIDE</span>
+                <h2>Find the Best Second-Hand Bike Shop in Udumalpet</h2>
+
+                <p>
+                    Looking for a pre-owned motorcycle? Compare bike
+                    models, prices, vehicle condition and ownership
+                    details before choosing the right option.
+                </p>
+
+                <p>
+                    A local dealer makes it easier to inspect bikes
+                    in person, ask questions and understand the
+                    documents required for purchase.
+                </p>
+
+                <a href="#contact" class="cm-btn">Enquire About Bikes <span>→</span></a>
+            </div>
+
+            <div class="cm-intro-image">
+                <img
+                    src="assets/Black_motorcycle.jpeg"
+                    alt="Black motorcycle in a studio setting"
+                    loading="lazy"
+                >
+                <div class="cm-image-caption">
+                    <strong>Choose with confidence</strong>
+                    <span>Inspect. Compare. Decide.</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cm-feature-grid">
+            <article class="cm-feature-card">
+                <span class="cm-feature-number">01</span>
+                <h3>Vehicle Condition</h3>
+                <p>Check the engine, tyres, brakes and overall motorcycle condition.</p>
+            </article>
+
+            <article class="cm-feature-card">
+                <span class="cm-feature-number">02</span>
+                <h3>Clear Documents</h3>
+                <p>Verify the RC, insurance, ownership and other vehicle records.</p>
+            </article>
+
+            <article class="cm-feature-card">
+                <span class="cm-feature-number">03</span>
+                <h3>Right Budget</h3>
+                <p>Compare prices and consider future servicing and repair costs.</p>
+            </article>
+        </div>
+
+        <div class="cm-split-content">
+            <div>
+                <span class="cm-label">BEFORE YOU BUY</span>
+                <h3>What to Look for in a Second-Hand Bike Shop in Udumalpet</h3>
+                <p>
+                    Choose a dealer who explains the bike's condition,
+                    price and ownership details clearly. Inspect the
+                    motorcycle, ask about its maintenance history and
+                    understand the ownership transfer process.
+                </p>
+            </div>
+
+            <div>
+                <span class="cm-label">LOCAL ADVANTAGE</span>
+                <h3>Benefits of Buying Used Motorcycles from a Local Dealer</h3>
+                <p>
+                    Visiting a local dealer lets you compare motorcycles
+                    in person, discuss your requirements and evaluate
+                    different models without travelling far. Always
+                    inspect the bike and verify its documents before buying.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- WHY CHOOSE CHERAN MOTORS -->
+
+<section class="cm-section cm-section-dark" id="why-choose-us">
+    <div class="cm-container">
+
+        <div class="cm-section-heading">
+            <span class="cm-label">GET TO KNOW US</span>
+            <h2>Why Choose Cheran Motors as Your Second-Hand Bike Shop in Udumalpet?</h2>
+            <p>
+                Exploring a pre-owned motorcycle starts with understanding
+                your needs. Cheran Motors is a local point of contact for
+                second-hand bike enquiries in Udumalpet.
+            </p>
+        </div>
+
+        <div class="cm-benefit-grid">
+            <article class="cm-benefit-card">
+                <div class="cm-card-icon">01</div>
+                <h3>Explore Different Second-Hand Bike Options</h3>
+                <p>
+                    Compare commuter and sporty motorcycles based on
+                    your budget, preferred brand and daily travel needs.
+                    Ask about available models and their vehicle details.
+                </p>
+            </article>
+
+            <article class="cm-benefit-card cm-benefit-highlight">
+                <div class="cm-card-icon">02</div>
+                <h3>Find Used Honda Bikes in Udumalpet</h3>
+                <p>
+                    Explore models such as Honda Shine, SP 125,
+                    Unicorn and Activa. Check the manufacturing year,
+                    kilometres driven and maintenance history.
+                </p>
+            </article>
+
+            <article class="cm-benefit-card">
+                <div class="cm-card-icon">03</div>
+                <h3>Get Guidance When Choosing a Pre-Owned Motorcycle</h3>
+                <p>
+                    Discuss your budget and riding requirements.
+                    Compare engine condition, fuel efficiency,
+                    comfort and ownership documents before deciding.
+                </p>
+            </article>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- POPULAR SECOND-HAND BIKES -->
+
+<section class="cm-section" id="bikes">
+    <div class="cm-container">
+
+        <div class="cm-section-heading">
+            <span class="cm-label">EXPLORE MOTORCYCLE TYPES</span>
+            <h2>Popular Second-Hand Bikes to Consider in Udumalpet</h2>
+            <p>
+                Explore different motorcycle types from popular brands.
+                Your choice should match your budget, comfort and
+                everyday riding requirements.
+            </p>
+        </div>
+
+        <div class="cm-bike-grid">
+
+            <article class="cm-bike-card">
+                <div class="cm-bike-image">
+                    <img
+                        src="assets/Honda_bike.jpg"
+                        alt="Honda commuter motorcycle"
+                        loading="lazy"
+                    >
+                    <span class="cm-bike-tag">COMMUTER</span>
+                </div>
+                <div class="cm-bike-info">
+                    <span class="cm-label">HONDA RANGE</span>
+                    <h3>Second-Hand Honda Motorcycles</h3>
+                    <p>
+                        Consider Honda Shine, SP 125, Unicorn and
+                        Activa based on condition, age and usage.
+                    </p>
+                    <a href="#contact" class="cm-text-link">Enquire Now →</a>
+                </div>
+            </article>
+
+            <article class="cm-bike-card">
+                <div class="cm-bike-image">
+                    <img
+                        src="assets/honda_cd.jpg"
+                        alt="Red commuter motorcycle"
+                        loading="lazy"
+                    >
+                    <span class="cm-bike-tag">DAILY USE</span>
+                </div>
+                <div class="cm-bike-info">
+                    <span class="cm-label">BUDGET OPTIONS</span>
+                    <h3>Budget-Friendly Used Bikes for Daily Travel</h3>
+                    <p>
+                        Explore models such as Hero Splendor Plus,
+                        HF Deluxe, Bajaj Platina and TVS Sport.
+                    </p>
+                    <a href="#contact" class="cm-text-link">Enquire Now →</a>
+                </div>
+            </article>
+
+            <article class="cm-bike-card">
+                <div class="cm-bike-image">
+                    <img
+                        src="assets/Black_motorcycle.jpeg"
+                        alt="Black sporty motorcycle"
+                        loading="lazy"
+                    >
+                    <span class="cm-bike-tag">SPORTY</span>
+                </div>
+                <div class="cm-bike-info">
+                    <span class="cm-label">EVERYDAY RIDING</span>
+                    <h3>Popular Motorcycles for Everyday Use</h3>
+                    <p>
+                        Compare Bajaj Pulsar, TVS Apache, Yamaha FZ,
+                        Hero Glamour and Honda Unicorn.
+                    </p>
+                    <a href="#contact" class="cm-text-link">Enquire Now →</a>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- HOW TO CHOOSE THE RIGHT BIKE -->
+
+<section class="cm-section cm-section-light" id="buying-guide">
+    <div class="cm-container">
+
+        <div class="cm-section-heading">
+            <span class="cm-label">SMART BUYING GUIDE</span>
+            <h2>How to Choose the Right Second-Hand Bike in Udumalpet</h2>
+            <p>
+                A good buying decision involves more than appearance
+                and price. Check the motorcycle carefully before
+                completing your purchase.
+            </p>
+        </div>
+
+        <div class="cm-guide-grid">
+
+            <article class="cm-guide-card">
+                <span class="cm-guide-number">01</span>
+                <h3>Check the Engine and Overall Bike Condition</h3>
+                <p>
+                    Inspect the engine, brakes, tyres, suspension,
+                    lights and bodywork. Look for unusual sounds,
+                    oil leaks or signs of previous damage.
+                </p>
+            </article>
+
+            <article class="cm-guide-card">
+                <span class="cm-guide-number">02</span>
+                <h3>Verify Bike Documents and Ownership Details</h3>
+                <p>
+                    Check the RC, insurance, PUC, chassis number
+                    and engine number. Also verify pending challans
+                    and outstanding loan records.
+                </p>
+            </article>
+
+            <article class="cm-guide-card">
+                <span class="cm-guide-number">03</span>
+                <h3>Compare Second-Hand Bike Prices in Udumalpet</h3>
+                <p>
+                    Compare similar models based on age, kilometres
+                    driven and condition. Include transfer, insurance
+                    and repair costs in your budget.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="cm-guide-note">
+            <div class="cm-guide-note-icon">✓</div>
+            <div>
+                <h3>One Important Buying Tip</h3>
+                <p>
+                    If possible, take a test ride and arrange an
+                    inspection by a qualified mechanic before
+                    finalising the purchase.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SECOND-HAND BIKE PRICES -->
+
+<section class="cm-section" id="bike-prices">
+    <div class="cm-container">
+
+        <div class="cm-price-layout">
+
+            <div class="cm-price-content">
+                <span class="cm-label">PLAN YOUR BUDGET</span>
+                <h2>What Is the Price of Second-Hand Bikes in Udumalpet?</h2>
+
+                <p>
+                    Used motorcycle prices depend on the brand,
+                    model, manufacturing year, kilometres driven
+                    and overall condition. Popular commuter bikes
+                    and sporty models can have different resale values.
+                </p>
+
+                <p>
+                    Remember to include insurance renewal, ownership
+                    transfer, servicing and possible repairs when
+                    planning your total budget.
+                </p>
+
+                <a href="#contact" class="cm-btn">Ask About Bike Prices →</a>
+            </div>
+
+            <div class="cm-price-factors">
+                <h3>What Affects the Price?</h3>
+
+                <div class="cm-price-factor">
+                    <span>01</span>
+                    <div>
+                        <strong>Brand & Model</strong>
+                        <p>Market demand and model popularity.</p>
+                    </div>
+                </div>
+
+                <div class="cm-price-factor">
+                    <span>02</span>
+                    <div>
+                        <strong>Age & Kilometres</strong>
+                        <p>Manufacturing year and previous usage.</p>
+                    </div>
+                </div>
+
+                <div class="cm-price-factor">
+                    <span>03</span>
+                    <div>
+                        <strong>Vehicle Condition</strong>
+                        <p>Engine, tyres, brakes and maintenance.</p>
+                    </div>
+                </div>
+
+                <div class="cm-price-factor">
+                    <span>04</span>
+                    <div>
+                        <strong>Additional Expenses</strong>
+                        <p>Insurance, transfer and repair costs.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="cm-affordable-box">
+            <div>
+                <span class="cm-label">BUY WITHIN YOUR BUDGET</span>
+                <h3>How to Find an Affordable Second-Hand Bike</h3>
+                <p>
+                    Set a budget, compare similar models and inspect
+                    the vehicle before buying. A low purchase price
+                    may not mean lower overall ownership costs.
+                </p>
+            </div>
+            <a href="#contact" class="cm-btn">Make an Enquiry →</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- WHERE TO BUY -->
+
+<section class="cm-section cm-section-dark" id="where-to-buy">
+    <div class="cm-container">
+
+        <div class="cm-dealer-layout">
+
+            <div class="cm-dealer-image">
+                <img
+                    src="assets/Black_motorcycle.jpeg"
+                    alt="Motorcycle showroom style photograph"
+                    loading="lazy"
+                >
+            </div>
+
+            <div class="cm-dealer-content">
+                <span class="cm-label">LOCAL BIKE ENQUIRIES</span>
+                <h2>Where to Buy Second-Hand Bikes in Udumalpet?</h2>
+
+                <p>
+                    Explore local dealers and compare motorcycles
+                    based on price, condition, brand and daily travel
+                    requirements. Inspect the bike and verify its
+                    documents before making a decision.
+                </p>
+
+                <h3>Finding a Suitable Used Bike Dealer</h3>
+                <p>
+                    Look for clear vehicle information, transparent
+                    pricing and proper ownership records. Visit in
+                    person to inspect the motorcycle and ask about
+                    the transfer process.
+                </p>
+
+                <h3>Why Visit Cheran Motors for Second-Hand Bike Enquiries?</h3>
+                <p>
+                    Cheran Motors is a local option for second-hand
+                    bike enquiries in Udumalpet. Discuss your preferred
+                    brand, budget and riding requirements to enquire
+                    about suitable pre-owned motorcycle options.
+                </p>
+
+                <a href="#contact" class="cm-btn">Contact Cheran Motors →</a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FAQ SECTION -->
+
+<section class="cm-section cm-section-light" id="faqs">
+    <div class="cm-container">
+
+        <div class="cm-section-heading cm-faq-heading">
+            <span class="cm-label">FREQUENTLY ASKED QUESTIONS</span>
+            <h2>Second-Hand Bike Shop in Udumalpet – FAQs</h2>
+            <p>
+                Find answers to common questions about buying
+                pre-owned motorcycles, prices and documents.
+            </p>
+        </div>
+
+        <div class="cm-faq-list">
+
+            <details class="cm-faq-item">
+                <summary>Which Is a Good Second-Hand Bike Shop in Udumalpet?</summary>
+                <p>
+                    Cheran Motors is a local option for second-hand
+                    bike enquiries in Udumalpet. Compare available
+                    motorcycles, check their condition and verify
+                    ownership documents before purchasing.
+                </p>
+            </details>
+
+            <details class="cm-faq-item">
+                <summary>What Is the Average Price of a Second-Hand Bike in Udumalpet?</summary>
+                <p>
+                    Prices vary by brand, model, manufacturing year,
+                    kilometres driven and vehicle condition. Compare
+                    similar motorcycles and include additional
+                    maintenance and transfer expenses in your budget.
+                </p>
+            </details>
+
+            <details class="cm-faq-item">
+                <summary>Can I Find Used Honda Bikes in Udumalpet?</summary>
+                <p>
+                    Buyers can enquire about popular Honda models
+                    such as Shine, SP 125, Unicorn and Activa.
+                    Check the bike's age, condition and service
+                    history before making a decision.
+                </p>
+            </details>
+
+            <details class="cm-faq-item">
+                <summary>What Documents Should I Check Before Buying a Used Bike?</summary>
+                <p>
+                    Check the RC, insurance, PUC certificate,
+                    engine and chassis numbers, ownership details
+                    and pending challans. Confirm the ownership
+                    transfer process before completing the purchase.
+                </p>
+            </details>
+
+            <details class="cm-faq-item">
+                <summary>How Do I Choose a Reliable Second-Hand Motorcycle Dealer?</summary>
+                <p>
+                    Look for clear vehicle details, transparent
+                    pricing and proper documentation. Inspect
+                    the motorcycle, compare prices and ask about
+                    its maintenance and ownership history.
+                </p>
+            </details>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FINAL CALL TO ACTION -->
+
+<section class="cm-final-cta" id="contact">
+    <div class="cm-container cm-final-cta-inner">
+        <div>
+            <span class="cm-label">CHERAN MOTORS</span>
+            <h2>Ready to Find Your Next Ride?</h2>
+            <p>
+                Tell us your preferred bike model and budget
+                to make a second-hand bike enquiry.
+            </p>
+        </div>
+
+        <a href="#home" class="cm-btn">Back to Top ↑</a>
+    </div>
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+    <div class="section-container footer-container">
+
+        <div class="footer-brand">
+            <h2>CHERAN <span>MOTORS</span></h2>
+
+            <p>Your Trusted Ride Partner</p>
+
+            <p>
+                Explore second-hand bike options in Udumalpet
+                and choose a motorcycle that suits your needs.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#bikes">Popular Bikes</a>
+            <a href="#why-choose-us">Why Choose Us</a>
+            <a href="#buying-guide">Buying Guide</a>
+            <a href="#faqs">FAQs</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Explore</h3>
+            <a href="#find-bike-shop">Find a Bike Shop</a>
+            <a href="#bike-prices">Bike Prices</a>
+            <a href="#where-to-buy">Where to Buy</a>
+            <a href="#contact">Enquiry Form</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            © <span id="currentYear"></span> Cheran Motors.
+            All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
